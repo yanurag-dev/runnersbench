@@ -10,7 +10,7 @@ The headline workload is a CI job: a Redis build with make -j, PostHog's lint (r
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Avrea | avrea-ubuntu-24.04-4-vcpu | $0.008 | per second | 74.2 | $0.0100 | 31.0 | 15.6 | 4.9 | 22.6 | 11.2 | 10.2 | 4.2 | 8.0 | 2.3 | 3.9 | 604 | 3.1 |
 | Checklane | checklane-4vcpu-ubuntu-2404 | $0.004 | per second | 77.5 | $0.0052 | 32.2 | 17.1 | 5.0 | 23.2 | 11.5 | 7.7 | 4.6 | 7.0 | 2.6 | 2.0 | 385 | 3.4 |
-| Celesto | celesto-large | $0.00133333 | per second | 78.3 | $0.0018 | 33.0 | 16.6 | 5.2 | 23.5 | 11.7 | – | – | 7.0 | 4.0 | 5.3 | 617 | 1.5 |
+| Celesto | celesto-large | $0.00133333 | per second | 78.8 | $0.0018 | 33.4 | 16.9 | 5.2 | 23.3 | 11.6 | – | – | 7.0 | 2.7 | 4.3 | 618 | 2.4 |
 | Buildkite | buildkite-linux-amd64-4x16 | $0.016 | per second | 80.1 | $0.0216* | 33.3 | 18.1 | 5.4 | 23.4 | 11.7 | 10.4 | 6.1 | 5.6 | 4.9 | 4.8 | 725 | 4.3 |
 | Tuist | tuist-linux-large | $0.0048 | per second | 81.3 | $0.0066 | 35.4 | 18.6 | 4.8 | 22.9 | 11.4 | 11.0 | 7.9 | 11.0 | 1.8 | 2.1 | 112 | 3.1 |
 | Jog Max | jog-max-4vcpu | $0.0048 | per second | 81.4 | $0.0066 | 33.5 | 19.1 | 5.2 | 23.7 | 11.4 | 36.8 | 9.2 | 9.0 | 3.8 | 13.3 | 110 | 11.7 |
@@ -73,7 +73,7 @@ The headline workload is a CI job: a Redis build with make -j, PostHog's lint (r
 
 ### Which GitHub Actions runner is the fastest?
 
-On Linux x64, Avrea ran the CI job fastest, in 74 s, ahead of Checklane (77 s) and Celesto (78 s). On Linux arm64, Avrea ran the CI job fastest, in 61 s, ahead of Depot (125 s) and WarpBuild (134 s). On macOS, Groundbox ran the CI job fastest, in 29 s, ahead of Tuist (32 s) and Avrea (32 s). The CI job is a Redis build with make -j, PostHog's lint and ty type check, and Zod's test suite run back to back; Macs skip the type check, which needs more memory than the smallest Macs have. Times are the median of three runs.
+On Linux x64, Avrea ran the CI job fastest, in 74 s, ahead of Checklane (77 s) and Celesto (79 s). On Linux arm64, Avrea ran the CI job fastest, in 61 s, ahead of Depot (125 s) and WarpBuild (134 s). On macOS, Groundbox ran the CI job fastest, in 29 s, ahead of Tuist (32 s) and Avrea (32 s). The CI job is a Redis build with make -j, PostHog's lint and ty type check, and Zod's test suite run back to back; Macs skip the type check, which needs more memory than the smallest Macs have. Times are the median of three runs.
 
 ### Which GitHub Actions runner is the cheapest?
 
