@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T23:52:39.589583+00:00",
- "sample_count": 132,
+ "generated_at": "2026-12-06T06:20:57.034530+00:00",
+ "sample_count": 120,
  "benchmark_versions": [
   6
  ],
@@ -26,28 +26,12 @@
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47180187133"
   },
   {
-   "run_id": "47389853569",
-   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47389853569"
-  },
-  {
    "run_id": "47508125159",
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47508125159"
   },
   {
-   "run_id": "47511412675",
-   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47511412675"
-  },
-  {
-   "run_id": "47513126502",
-   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47513126502"
-  },
-  {
-   "run_id": "47541333309",
-   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47541333309"
-  },
-  {
-   "run_id": "47556735181",
-   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47556735181"
+   "run_id": "47561187287",
+   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47561187287"
   }
  ],
  "metrics": [
@@ -84,12 +68,6 @@
   {
    "key": "redis_build",
    "label": "Redis build (s)",
-   "higher_is_better": false,
-   "group": "Real-world workloads"
-  },
-  {
-   "key": "compile_single",
-   "label": "SQLite compile, 1 thread (s)",
    "higher_is_better": false,
    "group": "Real-world workloads"
   },
@@ -214,7 +192,6 @@
     "posthog_typecheck": 13.740475965999998,
     "posthog_lint": 3.712229377000007,
     "redis_build": 19.300090597000008,
-    "compile_single": 9.048674003999999,
     "docker_cold": 9.411728338,
     "docker_cached": 3.4797906679999997,
     "queue": 14.0,
@@ -255,10 +232,6 @@
     "redis_build": [
      19.15450809500001,
      21.597259589000004
-    ],
-    "compile_single": [
-     9.039235962,
-     9.072363591000002
     ],
     "docker_cold": [
      8.879458628999998,
@@ -354,7 +327,6 @@
     "posthog_typecheck": 75.64969879499999,
     "posthog_lint": 11.814049090999998,
     "redis_build": 54.41263543000002,
-    "compile_single": 25.026119131,
     "docker_cold": 14.660095794999997,
     "docker_cached": 8.015233456999997,
     "queue": 12.0,
@@ -395,10 +367,6 @@
     "redis_build": [
      54.082459271999994,
      55.45144358799999
-    ],
-    "compile_single": [
-     24.900472423999997,
-     32.59939155
     ],
     "docker_cold": [
      14.301082798000003,
@@ -494,7 +462,6 @@
     "posthog_typecheck": 27.568265443999998,
     "posthog_lint": 7.540367766000003,
     "redis_build": 38.540680218000006,
-    "compile_single": 19.466088004,
     "docker_cold": 13.462180925999998,
     "docker_cached": 7.192639492000001,
     "queue": 3.0,
@@ -535,10 +502,6 @@
     "redis_build": [
      37.696780751000006,
      39.29139719300002
-    ],
-    "compile_single": [
-     19.373058852,
-     19.765738122
     ],
     "docker_cold": [
      12.687781818,
@@ -635,7 +598,6 @@
     "posthog_typecheck": 33.495711369999995,
     "posthog_lint": 7.842865392000007,
     "redis_build": 40.335244429,
-    "compile_single": 20.042579014999994,
     "docker_cold": 8.680103842999998,
     "docker_cached": 6.168329953999994,
     "queue": 38.0,
@@ -676,10 +638,6 @@
     "redis_build": [
      39.806556876,
      53.50397447999998
-    ],
-    "compile_single": [
-     19.923558105999994,
-     20.90573038899999
     ],
     "docker_cold": [
      8.467660745000003,
@@ -772,7 +730,6 @@
     "posthog_typecheck": 37.65789179699999,
     "posthog_lint": 9.184956738999993,
     "redis_build": 45.569639877999975,
-    "compile_single": 22.456824362,
     "docker_cold": 48.65125838099999,
     "docker_cached": 11.806879097000007,
     "queue": 6.0,
@@ -813,10 +770,6 @@
     "redis_build": [
      44.40315490499995,
      49.548677620999996
-    ],
-    "compile_single": [
-     22.189694878999944,
-     22.79486116699998
     ],
     "docker_cold": [
      46.739977745999994,
@@ -912,7 +865,6 @@
     "posthog_typecheck": 58.48574191000001,
     "posthog_lint": 14.854457411999995,
     "redis_build": 74.88012124900001,
-    "compile_single": 33.883666952000006,
     "docker_cold": 34.359444163999996,
     "docker_cached": 16.261972506000003,
     "queue": 21.0,
@@ -953,10 +905,6 @@
     "redis_build": [
      69.04479143500001,
      75.62015964899999
-    ],
-    "compile_single": [
-     33.527065403,
-     35.543425681
     ],
     "docker_cold": [
      33.668870259,
@@ -1052,7 +1000,6 @@
     "posthog_typecheck": 32.309203608,
     "posthog_lint": 7.500125340000004,
     "redis_build": 41.573838901000016,
-    "compile_single": 20.180389622000007,
     "docker_cold": 42.385124123,
     "docker_cached": 8.831404331999998,
     "queue": 20.0,
@@ -1093,10 +1040,6 @@
     "redis_build": [
      39.69745647399998,
      45.16348629699999
-    ],
-    "compile_single": [
-     20.12005213100001,
-     21.130609097000004
     ],
     "docker_cold": [
      41.30328697499999,
@@ -1192,7 +1135,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 2.6929437079999943,
     "redis_build": 13.321023083,
-    "compile_single": 5.747636833000001,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 26.0,
@@ -1230,10 +1172,6 @@
     "redis_build": [
      13.085160250000001,
      13.58806979100001
-    ],
-    "compile_single": [
-     5.5481468750000005,
-     5.767300041999995
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1314,7 +1252,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 3.041986874999999,
     "redis_build": 15.556742583000016,
-    "compile_single": 6.023146000000004,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 34.0,
@@ -1352,10 +1289,6 @@
     "redis_build": [
      13.319410291999986,
      16.096391834000002
-    ],
-    "compile_single": [
-     5.595818207999997,
-     6.121569999999998
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1436,7 +1369,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 3.4544525419999914,
     "redis_build": 16.016445417,
-    "compile_single": 7.583811709000003,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 30.0,
@@ -1474,10 +1406,6 @@
     "redis_build": [
      14.033033208999996,
      17.942879040999998
-    ],
-    "compile_single": [
-     7.0364506250000005,
-     19.896117750000002
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1558,7 +1486,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 3.823786083999998,
     "redis_build": 14.942517916000014,
-    "compile_single": 6.268164500000239,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 10.0,
@@ -1596,10 +1523,6 @@
     "redis_build": [
      14.835783375000005,
      14.964601041999998
-    ],
-    "compile_single": [
-     6.1949273330000025,
-     6.2694866249998995
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1680,7 +1603,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 20.62017054100002,
     "redis_build": 46.176551666999956,
-    "compile_single": 15.296616624999999,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 6.0,
@@ -1718,10 +1640,6 @@
     "redis_build": [
      44.185923625000015,
      67.66389837500003
-    ],
-    "compile_single": [
-     15.167161790999998,
-     15.900387209000016
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1802,7 +1720,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 2.6599196250000148,
     "redis_build": 12.277495958000003,
-    "compile_single": 5.082722624999995,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 21.0,
@@ -1840,10 +1757,6 @@
     "redis_build": [
      12.170170624999997,
      12.668864374999998
-    ],
-    "compile_single": [
-     5.043296458,
-     5.137550750000003
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -1921,7 +1834,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 6.485254832999999,
     "redis_build": 19.49455879200002,
-    "compile_single": 7.520296166999998,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 27.0,
@@ -1959,10 +1871,6 @@
     "redis_build": [
      18.27417641699998,
      19.66356108299999
-    ],
-    "compile_single": [
-     6.874138915999993,
-     7.530501624999999
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -2015,128 +1923,6 @@
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/46535601969"
   },
   {
-   "provider": "tuist",
-   "provider_name": "Tuist",
-   "label": "tuist-macos",
-   "arch": "arm64",
-   "platform": "macos",
-   "price_per_minute": 0.05,
-   "billing": "per second",
-   "pricing_caveat": null,
-   "cpu_models": [
-    "Apple M5 Pro (Virtual)"
-   ],
-   "vcpus": 8,
-   "memory_gib": 24.0,
-   "disk_gb": 269,
-   "virtualization": "apple",
-   "location": "Berlin, DE",
-   "coordinates": [
-    52.5244,
-    13.4105
-   ],
-   "network": "AS218377 Tuist GmbH",
-   "medians": {
-    "ci_job": 31.622040914999843,
-    "ci_cost": 0.02666666666666667,
-    "zod_test": 15.845527458000106,
-    "posthog_typecheck": null,
-    "posthog_lint": 2.6289585420008734,
-    "redis_build": 13.194172582999954,
-    "compile_single": 5.755980000000136,
-    "docker_cold": null,
-    "docker_cached": null,
-    "queue": 7.0,
-    "cache_restore": 2.209028959274292,
-    "cache_save": 2.045799970626831,
-    "download": 418.4011645588454,
-    "apt_install": 4.079976875000057,
-    "cpu_single": null,
-    "cpu_multi": null,
-    "memory": 193120.19,
-    "seq_read": 27828.959592,
-    "seq_write": 30729.616766,
-    "rand_read": 93230.784614,
-    "rand_write": 50896.20692,
-    "fsync": null
-   },
-   "ranges": {
-    "ci_job": [
-     31.537813041000845,
-     32.57236000100002
-    ],
-    "ci_cost": [
-     0.02666666666666667,
-     0.027500000000000004
-    ],
-    "zod_test": [
-     15.825745791999907,
-     16.573586583999997
-    ],
-    "posthog_typecheck": null,
-    "posthog_lint": [
-     2.602122539999982,
-     2.726837083000021
-    ],
-    "redis_build": [
-     13.063327040999866,
-     13.271936334000003
-    ],
-    "compile_single": [
-     5.7124941669999885,
-     7.5723552919999975
-    ],
-    "docker_cold": null,
-    "docker_cached": null,
-    "queue": [
-     7.0,
-     195.0
-    ],
-    "cache_restore": [
-     2.187655210494995,
-     2.3864262104034424
-    ],
-    "cache_save": [
-     1.7909672260284424,
-     2.1037650108337402
-    ],
-    "download": [
-     398.0645372942529,
-     597.7721184977033
-    ],
-    "apt_install": [
-     3.9714940420000033,
-     4.109449458000199
-    ],
-    "cpu_single": null,
-    "cpu_multi": null,
-    "memory": [
-     191253.15,
-     195632.92
-    ],
-    "seq_read": [
-     26391.807232,
-     30150.631698
-    ],
-    "seq_write": [
-     30119.386216,
-     31182.082099
-    ],
-    "rand_read": [
-     93190.587294,
-     94238.317446
-    ],
-    "rand_write": [
-     32545.89694,
-     53759.74935
-    ],
-    "fsync": null
-   },
-   "sample_count": 3,
-   "measured_at": "2026-12-05T10:54:17.696777+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47511412675"
-  },
-  {
    "provider": "warpbuild",
    "provider_name": "WarpBuild",
    "label": "warp-macos-26-arm64-6x",
@@ -2165,7 +1951,6 @@
     "posthog_typecheck": null,
     "posthog_lint": 3.7326169580000013,
     "redis_build": 14.834407583,
-    "compile_single": 6.006797167000002,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 31.0,
@@ -2203,10 +1988,6 @@
     "redis_build": [
      14.425680208999978,
      15.19098679199999
-    ],
-    "compile_single": [
-     5.852544791999996,
-     6.261937166000003
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -2287,7 +2068,6 @@
     "posthog_typecheck": 23.583085632,
     "posthog_lint": 6.1063059689999974,
     "redis_build": 26.290796393000022,
-    "compile_single": 13.497522413000002,
     "docker_cold": 33.353272851999996,
     "docker_cached": 18.493679717000003,
     "queue": 8.0,
@@ -2328,10 +2108,6 @@
     "redis_build": [
      26.19508663900001,
      26.659547000999993
-    ],
-    "compile_single": [
-     13.466601507,
-     14.504320633000003
     ],
     "docker_cold": [
      31.277321726,
@@ -2427,7 +2203,6 @@
     "posthog_typecheck": 15.577385592999995,
     "posthog_lint": 4.885102754000005,
     "redis_build": 22.612103135000012,
-    "compile_single": 11.238639991000001,
     "docker_cold": 10.173671119,
     "docker_cached": 4.157374257000001,
     "queue": 8.0,
@@ -2468,10 +2243,6 @@
     "redis_build": [
      22.518025723000022,
      22.77409590100001
-    ],
-    "compile_single": [
-     11.119114656999999,
-     11.246927123999999
     ],
     "docker_cold": [
      9.926542363,
@@ -2567,7 +2338,6 @@
     "posthog_typecheck": 30.81172451599999,
     "posthog_lint": 8.372876597999998,
     "redis_build": 46.589220246,
-    "compile_single": 15.197600376,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 38.0,
@@ -2608,10 +2378,6 @@
     "redis_build": [
      40.566216771,
      50.471604514000006
-    ],
-    "compile_single": [
-     14.986328993,
-     17.535194510000004
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -2701,7 +2467,6 @@
     "posthog_typecheck": 33.73233622200001,
     "posthog_lint": 6.7963201359999985,
     "redis_build": 36.635340420999995,
-    "compile_single": 11.114276191999998,
     "docker_cold": 7.4807826570000024,
     "docker_cached": 4.521920506000001,
     "queue": 10.0,
@@ -2742,10 +2507,6 @@
     "redis_build": [
      31.99657226300002,
      42.554421717
-    ],
-    "compile_single": [
-     11.061738695999999,
-     11.810753591999998
     ],
     "docker_cold": [
      5.860405475,
@@ -2841,7 +2602,6 @@
     "posthog_typecheck": 65.13818620499978,
     "posthog_lint": 6.29306145999999,
     "redis_build": 52.631578735000005,
-    "compile_single": 12.52936501299996,
     "docker_cold": 45.81738520600004,
     "docker_cached": null,
     "queue": 9.0,
@@ -2882,10 +2642,6 @@
     "redis_build": [
      51.22194772000012,
      54.08199622600023
-    ],
-    "compile_single": [
-     12.484054259000004,
-     12.682327158000135
     ],
     "docker_cold": [
      41.917891924,
@@ -2978,7 +2734,6 @@
     "posthog_typecheck": 18.076854736,
     "posthog_lint": 5.416877582,
     "redis_build": 23.446928971000006,
-    "compile_single": 11.727475329,
     "docker_cold": 10.442398871999998,
     "docker_cached": 6.081397403,
     "queue": 5.62,
@@ -3019,10 +2774,6 @@
     "redis_build": [
      21.891921868999987,
      23.45685131799999
-    ],
-    "compile_single": [
-     11.383345724,
-     11.754846310000001
     ],
     "docker_cold": [
      9.712174489999999,
@@ -3112,122 +2863,117 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": 135.72668023799997,
-    "ci_cost": 0.003022214666666667,
-    "zod_test": 59.05887526499998,
-    "posthog_typecheck": 29.858132807000004,
-    "posthog_lint": 9.865379869000009,
-    "redis_build": 38.30608750899998,
-    "compile_single": 23.440688033999997,
-    "docker_cold": 45.59807076599999,
-    "docker_cached": 15.162990276999995,
-    "queue": 17.0,
-    "cache_restore": 7.17368483543396,
-    "cache_save": 6.720799446105957,
-    "download": 374.0493779127552,
-    "apt_install": 3.355673130999996,
-    "cpu_single": 4321.19,
-    "cpu_multi": 16971.48,
-    "memory": 46103.76,
-    "seq_read": 15107.225384,
-    "seq_write": 10263.966009,
-    "rand_read": 58303.379775,
-    "rand_write": 60114.859009,
-    "fsync": 3189.581042
+    "ci_job": 139.78604255149997,
+    "ci_cost": 0.0031222144166666663,
+    "zod_test": 60.297846612,
+    "posthog_typecheck": 31.413014101000016,
+    "posthog_lint": 9.599005539999993,
+    "redis_build": 39.154427868,
+    "docker_cold": 39.157968905000004,
+    "docker_cached": 12.888893644,
+    "queue": 13.0,
+    "cache_restore": 6.883951425552368,
+    "cache_save": 6.693013429641724,
+    "download": 617.8290550905701,
+    "apt_install": 3.450170774,
+    "cpu_single": 4176.59,
+    "cpu_multi": 16535.8,
+    "memory": 57645.39,
+    "seq_read": 15190.546669,
+    "seq_write": 12199.438369,
+    "rand_read": 61381.307913,
+    "rand_write": 58825.011666,
+    "fsync": 3827.217278
    },
    "ranges": {
     "ci_job": [
-     135.34956133299997,
-     203.305731289
+     139.55820933199996,
+     140.01387577100002
     ],
     "ci_cost": [
-     0.003022214666666667,
-     0.004533322
+     0.003111103333333333,
+     0.0031333255
     ],
     "zod_test": [
-     57.82024418899999,
-     78.24833133700002
+     57.95198803400001,
+     61.69782403499994
     ],
     "posthog_typecheck": [
-     29.357849765999987,
-     53.53243375400001
+     30.40929919299998,
+     35.82413877700003
     ],
     "posthog_lint": [
-     8.917297648999977,
-     12.289665978999949
+     9.501375421000006,
+     9.69663565899998
     ],
     "redis_build": [
-     37.89237451700001,
-     59.23530021900001
-    ],
-    "compile_single": [
-     20.396993898,
-     25.658518289999996
+     37.150858986,
+     41.147498214999985
     ],
     "docker_cold": [
-     44.960670887000006,
-     54.61202288599999
+     36.907715352,
+     46.685685891999995
     ],
     "docker_cached": [
-     14.404566381000002,
-     21.966587647999997
+     11.457827350000002,
+     15.444016465999997
     ],
     "queue": [
-     15.0,
-     22.0
+     13.0,
+     13.0
     ],
     "cache_restore": [
-     5.27362585067749,
-     20.878350734710693
+     5.013773202896118,
+     9.727023601531982
     ],
     "cache_save": [
-     6.000438451766968,
-     7.010094165802002
+     5.564558744430542,
+     7.029861927032471
     ],
     "download": [
-     146.21142233370645,
-     403.9020412356496
+     531.2686290672995,
+     700.1580751787387
     ],
     "apt_install": [
-     3.326746589999999,
-     6.168322006000004
+     3.1515760900000025,
+     4.871064620000002
     ],
     "cpu_single": [
-     3196.81,
-     4326.58
+     3929.89,
+     4336.41
     ],
     "cpu_multi": [
-     13027.65,
-     17061.85
+     16150.7,
+     17078.66
     ],
     "memory": [
-     37059.47,
-     50174.37
+     48827.38,
+     70965.35
     ],
     "seq_read": [
-     11440.745594,
-     15577.235719
+     14321.614714,
+     15875.151252
     ],
     "seq_write": [
-     6200.747257,
-     10621.497541
+     11975.587852,
+     12609.472383
     ],
     "rand_read": [
-     45433.837744,
-     60646.95687
+     58988.534098,
+     62326.444904
     ],
     "rand_write": [
-     47293.513766,
-     61498.5001
+     58082.261183,
+     63431.104593
     ],
     "fsync": [
-     1722.527747,
-     3859.114089
+     3636.636336,
+     4207.779222
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-12-04T17:43:27.325867+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47389853569"
+   "measured_at": "2026-12-06T06:04:40.759063+00:00",
+   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47561187287"
   },
   {
    "provider": "checklane",
@@ -3258,7 +3004,6 @@
     "posthog_typecheck": 17.120703801999994,
     "posthog_lint": 4.994265247000001,
     "redis_build": 23.154656674999984,
-    "compile_single": 11.494437142999999,
     "docker_cold": 7.683717765999999,
     "docker_cached": 4.582195216999999,
     "queue": 7.0,
@@ -3299,10 +3044,6 @@
     "redis_build": [
      23.060144464000018,
      23.340737133000005
-    ],
-    "compile_single": [
-     11.369090937,
-     11.949388830000002
     ],
     "docker_cold": [
      7.405832318,
@@ -3370,140 +3111,6 @@
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/46535601969"
   },
   {
-   "provider": "circleci",
-   "provider_name": "CircleCI",
-   "label": "circleci-linux-x86-large",
-   "arch": "x64",
-   "platform": "x64",
-   "price_per_minute": 0.012,
-   "billing": "per second",
-   "pricing_caveat": "Billed at 20 credits a minute; the price assumes $0.0006 a credit, the Performance plan's rate.",
-   "cpu_models": [
-    "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz"
-   ],
-   "vcpus": 4,
-   "memory_gib": 15.3,
-   "disk_gb": 155,
-   "virtualization": "amazon",
-   "location": "Ashburn, US",
-   "coordinates": [
-    39.0437,
-    -77.4875
-   ],
-   "network": "AS14618 Amazon.com, Inc.",
-   "medians": {
-    "ci_job": 201.821952526,
-    "ci_cost": 0.0404,
-    "zod_test": 75.00051376800002,
-    "posthog_typecheck": 47.89745262299999,
-    "posthog_lint": 14.556667472000015,
-    "redis_build": 63.42407805100001,
-    "compile_single": 22.946849427999993,
-    "docker_cold": null,
-    "docker_cached": null,
-    "queue": 4.339,
-    "cache_restore": 3.321495294570923,
-    "cache_save": 3.704897165298462,
-    "download": 685.2861555773083,
-    "apt_install": 15.58377264,
-    "cpu_single": 2974.62,
-    "cpu_multi": 6184.89,
-    "memory": 23567.4,
-    "seq_read": 524.671684,
-    "seq_write": 524.671684,
-    "rand_read": 4997.467848,
-    "rand_write": 4997.601119,
-    "fsync": 351.094672
-   },
-   "ranges": {
-    "ci_job": [
-     200.05968723800007,
-     206.434181676
-    ],
-    "ci_cost": [
-     0.0402,
-     0.0414
-    ],
-    "zod_test": [
-     73.68895382899996,
-     78.02746921600004
-    ],
-    "posthog_typecheck": [
-     47.07842794700002,
-     50.950664593
-    ],
-    "posthog_lint": [
-     14.381563562000025,
-     14.779033149999975
-    ],
-    "redis_build": [
-     62.80077054200001,
-     65.730226687
-    ],
-    "compile_single": [
-     22.068448680000003,
-     23.153100164999998
-    ],
-    "docker_cold": null,
-    "docker_cached": null,
-    "queue": [
-     3.435,
-     9.298
-    ],
-    "cache_restore": [
-     3.3078064918518066,
-     3.435518741607666
-    ],
-    "cache_save": [
-     3.6903295516967773,
-     3.7797255516052246
-    ],
-    "download": [
-     483.3804279041436,
-     719.9544525711244
-    ],
-    "apt_install": [
-     14.260045069,
-     15.999542472000002
-    ],
-    "cpu_single": [
-     2963.65,
-     2974.94
-    ],
-    "cpu_multi": [
-     6175.1,
-     6191.29
-    ],
-    "memory": [
-     19973.6,
-     23859.07
-    ],
-    "seq_read": [
-     524.567025,
-     524.706593
-    ],
-    "seq_write": [
-     524.671684,
-     524.671735
-    ],
-    "rand_read": [
-     4996.601586,
-     4997.667755
-    ],
-    "rand_write": [
-     4996.934764,
-     4997.601119
-    ],
-    "fsync": [
-     349.965003,
-     357.464254
-    ]
-   },
-   "sample_count": 3,
-   "measured_at": "2026-12-05T11:11:33.324660+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47513126502"
-  },
-  {
    "provider": "depot",
    "provider_name": "Depot",
    "label": "depot-ubuntu-24.04-4",
@@ -3532,7 +3139,6 @@
     "posthog_typecheck": 24.156682404999998,
     "posthog_lint": 7.263396080000007,
     "redis_build": 29.557981855999998,
-    "compile_single": 13.872841697,
     "docker_cold": 12.461915160000002,
     "docker_cached": 8.934482306,
     "queue": 3.0,
@@ -3573,10 +3179,6 @@
     "redis_build": [
      25.927788625000005,
      30.663397400999997
-    ],
-    "compile_single": [
-     13.067235878,
-     13.875936688
     ],
     "docker_cold": [
      11.570674176,
@@ -3673,7 +3275,6 @@
     "posthog_typecheck": 40.416958265000005,
     "posthog_lint": 11.459319927999992,
     "redis_build": 60.42084503399997,
-    "compile_single": 24.616884517000003,
     "docker_cold": 23.947273299000003,
     "docker_cached": 14.204558444,
     "queue": 4.0,
@@ -3714,10 +3315,6 @@
     "redis_build": [
      59.32122426000001,
      64.79059735899997
-    ],
-    "compile_single": [
-     19.185552600999998,
-     25.278790576
     ],
     "docker_cold": [
      21.324614402999998,
@@ -3813,7 +3410,6 @@
     "posthog_typecheck": 44.93815637899999,
     "posthog_lint": 10.921287438,
     "redis_build": 29.03891385700001,
-    "compile_single": 14.599866819999999,
     "docker_cold": 11.433492393,
     "docker_cached": null,
     "queue": 7.0,
@@ -3854,10 +3450,6 @@
     "redis_build": [
      27.909707867999998,
      30.438960242000007
-    ],
-    "compile_single": [
-     14.515830466000002,
-     14.813251705000003
     ],
     "docker_cold": [
      10.91783422,
@@ -3928,8 +3520,8 @@
    "arch": "x64",
    "platform": "x64",
    "price_per_minute": 0.001333,
-   "billing": "per second, 1 min minimum",
-   "pricing_caveat": null,
+   "billing": "per minute, rounded up",
+   "pricing_caveat": "Capacity is a block you hold, not a charge per job: a 4 vCPU, 16 GiB block is $40 a month with unlimited minutes, or $0.08 an hour (this rate) with a one-hour minimum. A block runs one 4 vCPU job at a time.",
    "cpu_models": [
     "AMD EPYC-Genoa-v2 Processor"
    ],
@@ -3945,12 +3537,11 @@
    "network": "AS32613 Leaseweb Canada Inc.",
    "medians": {
     "ci_job": 125.14043525100624,
-    "ci_cost": 0.0027993,
+    "ci_cost": 0.003999,
     "zod_test": 50.66046001799987,
     "posthog_typecheck": 31.33435018000091,
     "posthog_lint": 8.386850972998218,
     "redis_build": 34.06421449099798,
-    "compile_single": 17.701898811999854,
     "docker_cold": 23.069010109000374,
     "docker_cached": 10.405274615000003,
     "queue": 2.0,
@@ -3973,8 +3564,8 @@
      126.01421360599647
     ],
     "ci_cost": [
-     0.0027770833333333332,
-     0.002821516666666667
+     0.003999,
+     0.003999
     ],
     "zod_test": [
      49.65938968099999,
@@ -3991,10 +3582,6 @@
     "redis_build": [
      33.846994862997235,
      35.02768380500129
-    ],
-    "compile_single": [
-     17.44496402099685,
-     17.907638890999806
     ],
     "docker_cold": [
      22.105726404999587,
@@ -4090,7 +3677,6 @@
     "posthog_typecheck": 43.332814611,
     "posthog_lint": 9.878843048000007,
     "redis_build": 32.44050090799999,
-    "compile_single": 17.034995877,
     "docker_cold": 17.629041849000004,
     "docker_cached": 8.412752155,
     "queue": 7.0,
@@ -4131,10 +3717,6 @@
     "redis_build": [
      29.88468127599998,
      32.80877968499999
-    ],
-    "compile_single": [
-     16.573022791999996,
-     17.45910969
     ],
     "docker_cold": [
      16.596174567999995,
@@ -4230,7 +3812,6 @@
     "posthog_typecheck": 31.368290109000004,
     "posthog_lint": 7.873837335000005,
     "redis_build": 34.198837150999964,
-    "compile_single": 17.482406069,
     "docker_cold": 29.072367737,
     "docker_cached": 16.670515004000002,
     "queue": 519.0,
@@ -4271,10 +3852,6 @@
     "redis_build": [
      33.384208172,
      37.225338486
-    ],
-    "compile_single": [
-     14.074869985,
-     17.946003895
     ],
     "docker_cold": [
      27.352286259000003,
@@ -4370,7 +3947,6 @@
     "posthog_typecheck": 25.308867495999976,
     "posthog_lint": 5.896101821000002,
     "redis_build": 31.988926495000015,
-    "compile_single": 15.189312933,
     "docker_cold": 28.502534656999998,
     "docker_cached": 9.235939345000002,
     "queue": 12.0,
@@ -4411,10 +3987,6 @@
     "redis_build": [
      24.924526344000014,
      32.89167465400001
-    ],
-    "compile_single": [
-     14.162753373000001,
-     15.887746927000002
     ],
     "docker_cold": [
      21.742769872,
@@ -4479,146 +4051,6 @@
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47508125159"
   },
   {
-   "provider": "jog",
-   "provider_name": "Jog Max",
-   "label": "jog-max-4vcpu",
-   "arch": "x64",
-   "platform": "x64",
-   "price_per_minute": 0.0048,
-   "billing": "per second",
-   "pricing_caveat": null,
-   "cpu_models": [
-    "AMD EPYC"
-   ],
-   "vcpus": 4,
-   "memory_gib": 15.6,
-   "disk_gb": 106,
-   "virtualization": "kvm",
-   "location": "Beauharnois, CA",
-   "coordinates": [
-    45.3134,
-    -73.8725
-   ],
-   "network": "AS16276 OVH SAS",
-   "medians": {
-    "ci_job": 81.43321921800003,
-    "ci_cost": 0.006559999999999999,
-    "zod_test": 33.454700701000036,
-    "posthog_typecheck": 19.07062729300003,
-    "posthog_lint": 5.162531323000053,
-    "redis_build": 23.72294350200002,
-    "compile_single": 11.444607939999997,
-    "docker_cold": 36.809161833000005,
-    "docker_cached": 9.165860519499999,
-    "queue": 9.0,
-    "cache_restore": 3.8329997062683105,
-    "cache_save": 13.30154299736023,
-    "download": 109.80932444921027,
-    "apt_install": 11.725222708999997,
-    "cpu_single": 6737.96,
-    "cpu_multi": 26481.22,
-    "memory": 23160.84,
-    "seq_read": 1726.914226,
-    "seq_write": 429.70302,
-    "rand_read": 87450.636624,
-    "rand_write": 81643.690421,
-    "fsync": 6069.893011
-   },
-   "ranges": {
-    "ci_job": [
-     80.720656467,
-     83.1280731120001
-    ],
-    "ci_cost": [
-     0.00648,
-     0.006719999999999999
-    ],
-    "zod_test": [
-     33.04078305999997,
-     34.11467648500002
-    ],
-    "posthog_typecheck": [
-     18.350324502999968,
-     20.787897585999985
-    ],
-    "posthog_lint": [
-     5.0677635410000335,
-     5.183099634999991
-    ],
-    "redis_build": [
-     23.42614647900001,
-     23.900454689000014
-    ],
-    "compile_single": [
-     11.389298131000004,
-     11.551464313999986
-    ],
-    "docker_cold": [
-     35.11261989100001,
-     37.697781652
-    ],
-    "docker_cached": [
-     9.012686336999998,
-     9.319034702
-    ],
-    "queue": [
-     9.0,
-     11.0
-    ],
-    "cache_restore": [
-     2.7528393268585205,
-     4.772151947021484
-    ],
-    "cache_save": [
-     12.352551460266113,
-     13.504058122634888
-    ],
-    "download": [
-     60.460254966219615,
-     109.91880717823419
-    ],
-    "apt_install": [
-     11.708422797999997,
-     23.293398103999998
-    ],
-    "cpu_single": [
-     6418.69,
-     6780.19
-    ],
-    "cpu_multi": [
-     26363.0,
-     26552.83
-    ],
-    "memory": [
-     23129.96,
-     24333.02
-    ],
-    "seq_read": [
-     1632.275385,
-     2336.055664
-    ],
-    "seq_write": [
-     419.640045,
-     1507.231893
-    ],
-    "rand_read": [
-     86497.966802,
-     88642.890474
-    ],
-    "rand_write": [
-     77429.838011,
-     83936.604226
-    ],
-    "fsync": [
-     5832.216778,
-     9093.690631
-    ]
-   },
-   "sample_count": 3,
-   "measured_at": "2026-12-05T18:58:11.477569+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47556735181"
-  },
-  {
    "provider": "latchkey",
    "provider_name": "Latchkey",
    "label": "latchkey-medium",
@@ -4647,7 +4079,6 @@
     "posthog_typecheck": 49.384968499,
     "posthog_lint": 13.57024399800001,
     "redis_build": 81.88652185299998,
-    "compile_single": 24.989103642999993,
     "docker_cold": 23.563578986999996,
     "docker_cached": 13.648968600000003,
     "queue": 20.0,
@@ -4688,10 +4119,6 @@
     "redis_build": [
      79.6886677019993,
      83.31211543499998
-    ],
-    "compile_single": [
-     22.254171277000005,
-     25.50818399200034
     ],
     "docker_cold": [
      22.482863687,
@@ -4787,7 +4214,6 @@
     "posthog_typecheck": 20.521340959,
     "posthog_lint": 5.026444361999999,
     "redis_build": 23.24310610500001,
-    "compile_single": 11.356382972999999,
     "docker_cold": 11.401482721,
     "docker_cached": 5.096317831,
     "queue": 7.0,
@@ -4828,10 +4254,6 @@
     "redis_build": [
      23.212908073000023,
      23.33259889499999
-    ],
-    "compile_single": [
-     11.324163442,
-     11.768345361000002
     ],
     "docker_cold": [
      11.268248961,
@@ -4927,7 +4349,6 @@
     "posthog_typecheck": 29.767368122000107,
     "posthog_lint": 8.661769670000467,
     "redis_build": 40.75421063499999,
-    "compile_single": 15.147581140000057,
     "docker_cold": 18.052170493999995,
     "docker_cached": 9.65104115600002,
     "queue": 10.0,
@@ -4968,10 +4389,6 @@
     "redis_build": [
      40.40249842899999,
      41.034606822
-    ],
-    "compile_single": [
-     14.760514117999946,
-     15.769205138000189
     ],
     "docker_cold": [
      16.659659290999997,
@@ -5067,7 +4484,6 @@
     "posthog_typecheck": 18.994240037000004,
     "posthog_lint": 5.081689404999999,
     "redis_build": 24.809293052000015,
-    "compile_single": 11.856425498,
     "docker_cold": 11.190529865,
     "docker_cached": 6.50050859000001,
     "queue": 12.0,
@@ -5108,10 +4524,6 @@
     "redis_build": [
      24.753155971000012,
      25.598264365999995
-    ],
-    "compile_single": [
-     11.517890622,
-     11.933674786000001
     ],
     "docker_cold": [
      10.648106403,
@@ -5207,7 +4619,6 @@
     "posthog_typecheck": 40.562147114000005,
     "posthog_lint": 7.004612107999996,
     "redis_build": 47.62163754100001,
-    "compile_single": 13.300586552999999,
     "docker_cold": 45.619942526,
     "docker_cached": 23.101295554000004,
     "queue": 15.0,
@@ -5248,10 +4659,6 @@
     "redis_build": [
      31.37567490700002,
      47.82258470299999
-    ],
-    "compile_single": [
-     13.196122809999999,
-     22.603901040000004
     ],
     "docker_cold": [
      45.154673024999994,
@@ -5347,7 +4754,6 @@
     "posthog_typecheck": 25.167809415999997,
     "posthog_lint": 5.476753244999998,
     "redis_build": 27.30212653800001,
-    "compile_single": 31.167645853000003,
     "docker_cold": 43.848530344,
     "docker_cached": 21.212060645999998,
     "queue": 15.0,
@@ -5385,10 +4791,6 @@
     "redis_build": [
      27.13481748199996,
      27.394504387000012
-    ],
-    "compile_single": [
-     30.257637654,
-     31.920232264000006
     ],
     "docker_cold": [
      41.641757902,
@@ -5484,7 +4886,6 @@
     "posthog_typecheck": 64.15131594900004,
     "posthog_lint": 14.238498877020902,
     "redis_build": 59.849777206996805,
-    "compile_single": 20.950246488006087,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 9.0,
@@ -5525,10 +4926,6 @@
     "redis_build": [
      41.899194829995395,
      60.220532671010005
-    ],
-    "compile_single": [
-     20.292779331008205,
-     30.337996608985122
     ],
     "docker_cold": null,
     "docker_cached": null,
@@ -5618,7 +5015,6 @@
     "posthog_typecheck": 22.968712773,
     "posthog_lint": 5.241630249,
     "redis_build": 24.091006789000005,
-    "compile_single": 14.050757892000004,
     "docker_cold": 17.745435949,
     "docker_cached": 11.75724469,
     "queue": 8.0,
@@ -5659,10 +5055,6 @@
     "redis_build": [
      23.32486548700001,
      36.76803081899999
-    ],
-    "compile_single": [
-     13.392112118,
-     14.345252561999999
     ],
     "docker_cold": [
      17.088961261999998,
@@ -5730,146 +5122,6 @@
    "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/46535601969"
   },
   {
-   "provider": "tuist",
-   "provider_name": "Tuist",
-   "label": "tuist-linux-large",
-   "arch": "x64",
-   "platform": "x64",
-   "price_per_minute": 0.0048,
-   "billing": "per second",
-   "pricing_caveat": null,
-   "cpu_models": [
-    "AMD Ryzen 9 9950X 16-Core Processor"
-   ],
-   "vcpus": 5,
-   "memory_gib": 17.6,
-   "disk_gb": 105,
-   "virtualization": null,
-   "location": "Gravelines, FR",
-   "coordinates": [
-    50.9865,
-    2.1281
-   ],
-   "network": "AS16276 OVH SAS",
-   "medians": {
-    "ci_job": 81.34190954100012,
-    "ci_cost": 0.006559999999999999,
-    "zod_test": 35.390002761999995,
-    "posthog_typecheck": 18.58236592500009,
-    "posthog_lint": 4.753186502000062,
-    "redis_build": 22.883395148000005,
-    "compile_single": 11.419545720999992,
-    "docker_cold": 11.037269836,
-    "docker_cached": 7.935191559499998,
-    "queue": 11.0,
-    "cache_restore": 1.8355293273925781,
-    "cache_save": 2.148688793182373,
-    "download": 111.66685404029803,
-    "apt_install": 3.053082132,
-    "cpu_single": 6739.78,
-    "cpu_multi": 26528.35,
-    "memory": 17299.93,
-    "seq_read": 42714.460887,
-    "seq_write": 12871.950181,
-    "rand_read": 515560.429305,
-    "rand_write": 338677.088194,
-    "fsync": 117656.734327
-   },
-   "ranges": {
-    "ci_job": [
-     76.52267558500003,
-     92.47102573999985
-    ],
-    "ci_cost": [
-     0.00616,
-     0.0074399999999999996
-    ],
-    "zod_test": [
-     31.149360795999996,
-     39.690017750999914
-    ],
-    "posthog_typecheck": [
-     17.754900553000027,
-     22.570131547000074
-    ],
-    "posthog_lint": [
-     4.735019088000001,
-     5.303514567999855
-    ],
-    "redis_build": [
-     22.616354351999973,
-     24.907361874000003
-    ],
-    "compile_single": [
-     11.24619161999999,
-     13.472248440999977
-    ],
-    "docker_cold": [
-     10.344440902999963,
-     17.672507809000003
-    ],
-    "docker_cached": [
-     7.3999945089999954,
-     8.47038861
-    ],
-    "queue": [
-     11.0,
-     16.0
-    ],
-    "cache_restore": [
-     1.1184313297271729,
-     2.791247606277466
-    ],
-    "cache_save": [
-     2.009415626525879,
-     2.59307861328125
-    ],
-    "download": [
-     111.13776047658529,
-     113.52580883664609
-    ],
-    "apt_install": [
-     2.6778776719999655,
-     4.710895472000004
-    ],
-    "cpu_single": [
-     6712.75,
-     6756.08
-    ],
-    "cpu_multi": [
-     26488.79,
-     26775.11
-    ],
-    "memory": [
-     17178.47,
-     17493.18
-    ],
-    "seq_read": [
-     36713.860479,
-     42882.221863
-    ],
-    "seq_write": [
-     11712.709946,
-     16260.512194
-    ],
-    "rand_read": [
-     483256.782881,
-     548787.814146
-    ],
-    "rand_write": [
-     324742.683821,
-     342319.312046
-    ],
-    "fsync": [
-     92569.143086,
-     122563.243676
-    ]
-   },
-   "sample_count": 3,
-   "measured_at": "2026-12-05T16:20:13.272326+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47541333309"
-  },
-  {
    "provider": "ubicloud",
    "provider_name": "Ubicloud",
    "label": "ubicloud-standard-4",
@@ -5899,7 +5151,6 @@
     "posthog_typecheck": 29.330211202999998,
     "posthog_lint": 8.790417663999989,
     "redis_build": 38.427464931,
-    "compile_single": 12.647094682999999,
     "docker_cold": 21.944148076999998,
     "docker_cached": 9.204640051999998,
     "queue": 17.0,
@@ -5940,10 +5191,6 @@
     "redis_build": [
      35.55083036099998,
      39.323134848000024
-    ],
-    "compile_single": [
-     11.836615548000001,
-     15.279070278999999
     ],
     "docker_cold": [
      20.601020335999998,
@@ -6039,7 +5286,6 @@
     "posthog_typecheck": 33.063297617,
     "posthog_lint": 7.655746535000002,
     "redis_build": 36.52272718100002,
-    "compile_single": 12.865031786,
     "docker_cold": 21.711258203999996,
     "docker_cached": 10.249046523,
     "queue": 10.0,
@@ -6080,10 +5326,6 @@
     "redis_build": [
      34.6588648,
      37.826312089
-    ],
-    "compile_single": [
-     12.494754866000001,
-     14.317533100000002
     ],
     "docker_cold": [
      17.833801369,
@@ -6160,7 +5402,6 @@
   "buildkite": "#6cc5b0",
   "celesto": "#3ca951",
   "checklane": "#ff8ab7",
-  "circleci": "#343a40",
   "depot": "#a463f2",
   "flamewill": "#97bbf5",
   "github": "#9c6b4e",
@@ -6177,7 +5418,6 @@
   "runjob": "#c2255c",
   "runloft": "#e8590c",
   "starsling": "#8f2d56",
-  "tuist": "#b197fc",
   "ubicloud": "#8c8c1a",
   "warpbuild": "#00a3a3"
  },
@@ -6201,10 +5441,10 @@
    "error": "the cached build didn't reuse the npm ci layer"
   },
   {
-   "label": "jog-4vcpu",
-   "run_id": "47508125159",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the npm ci layer"
+   "label": "celesto-large",
+   "run_id": "47561187287",
+   "benchmark": "posthog_lint",
+   "error": "['curl', '-sS', '-L', '--fail', '-o', '/tmp/celesto-actions-runner/_work/_temp/posthog-lint/download.tar.gz', '-w', '%{speed_download} %{size_download} %{time_total} %{time_connect} %{time_starttransfer}', 'https://codeload.github.com/PostHog/posthog/tar.gz/d6c597dcce1ddda132844d43f99c90a604fef6df'] exited 56: curl: (56) Recv failure: Connection timed out"
   },
   {
    "label": "jog-4vcpu",
@@ -6213,8 +5453,8 @@
    "error": "the cached build didn't reuse the npm ci layer"
   },
   {
-   "label": "jog-max-4vcpu",
-   "run_id": "47556735181",
+   "label": "jog-4vcpu",
+   "run_id": "47508125159",
    "benchmark": "docker",
    "error": "the cached build didn't reuse the npm ci layer"
   },
@@ -6265,12 +5505,6 @@
    "run_id": "46535601969",
    "benchmark": "cache",
    "error": "cache-hit='', restored 0 bytes"
-  },
-  {
-   "label": "tuist-linux-large",
-   "run_id": "47541333309",
-   "benchmark": "docker",
-   "error": "the cached build didn't reuse the npm ci layer"
   },
   {
    "label": "flamewill-4vcpu-16gb-ubuntu-2404",
@@ -6346,10 +5580,6 @@
    "note": "ISO 27001 is also in progress.",
    "source": "https://trust.celesto.ai/"
   },
-  "circleci": {
-   "soc2": "Type II",
-   "source": "https://circleci.com/security/"
-  },
   "depot": {
    "soc2": "Type II",
    "source": "https://depot.dev/security"
@@ -6362,10 +5592,6 @@
   "groundbox": {
    "note": "Says it has no SOC 2 report.",
    "source": "https://groundbox.dev/compare/blacksmith"
-  },
-  "heaven": {
-   "soc2": "In progress",
-   "source": "https://heaven.dev/"
   },
   "luxor": {
    "soc2": "In progress",
