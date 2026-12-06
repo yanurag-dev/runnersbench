@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:30:03.409019+00:00",
+ "generated_at": "2026-12-06T15:37:29.511912+00:00",
  "sample_count": 130,
  "benchmark_versions": [
   6
@@ -46,8 +46,8 @@
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47556735181"
   },
   {
-   "run_id": "47666561713",
-   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47666561713"
+   "run_id": "47667361452",
+   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47667361452"
   }
  ],
  "metrics": [
@@ -3112,28 +3112,28 @@
    ],
    "network": "AS29066 velia.net Internetdienste GmbH",
    "medians": {
-    "ci_job": 79.56416358899997,
-    "ci_cost": 0.0017777733333333332,
-    "zod_test": 33.27728573400003,
-    "posthog_typecheck": 17.89830720699996,
-    "posthog_lint": 5.004183339999997,
-    "redis_build": 23.384387307999987,
-    "compile_single": 11.685671603000003,
+    "ci_job": 80.33083774300002,
+    "ci_cost": 0.0017999955,
+    "zod_test": 34.565936051999984,
+    "posthog_typecheck": 17.24751543000002,
+    "posthog_lint": 5.047344212000013,
+    "redis_build": 23.470042049,
+    "compile_single": 11.717404965000014,
     "docker_cold": null,
     "docker_cached": null,
-    "queue": 7.0,
-    "cache_restore": 2.7201943397521973,
-    "cache_save": 3.2956302165985107,
-    "download": 457.2665015868152,
-    "apt_install": 1.5771463900000011,
-    "cpu_single": 6655.42,
-    "cpu_multi": 25938.45,
-    "memory": 19880.93,
-    "seq_read": 40517.700808,
-    "seq_write": 19043.596884,
-    "rand_read": 864847.676822,
-    "rand_write": 684154.989667,
-    "fsync": 35558.144186
+    "queue": 6.0,
+    "cache_restore": 2.8537847995758057,
+    "cache_save": 3.5340468883514404,
+    "download": 434.45186011676196,
+    "apt_install": 1.3811449029999991,
+    "cpu_single": 6624.5,
+    "cpu_multi": 26078.22,
+    "memory": 19729.0,
+    "seq_read": 39635.557676,
+    "seq_write": 20030.940128,
+    "rand_read": 873408.106126,
+    "rand_write": 692878.541431,
+    "fsync": 35173.682632
    },
    "ranges": {
     "ci_job": null,
@@ -3160,8 +3160,8 @@
     "fsync": null
    },
    "sample_count": 1,
-   "measured_at": "2026-12-06T15:23:20.621361+00:00",
-   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47666561713"
+   "measured_at": "2026-12-06T15:31:16.959880+00:00",
+   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47667361452"
   },
   {
    "provider": "checklane",
