@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:59:56.864997+00:00",
+ "generated_at": "2026-12-06T13:09:18.288734+00:00",
  "sample_count": 130,
  "benchmark_versions": [
   6
@@ -46,8 +46,8 @@
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47556735181"
   },
   {
-   "run_id": "47651836421",
-   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47651836421"
+   "run_id": "47652559905",
+   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47652559905"
   }
  ],
  "metrics": [
@@ -3099,41 +3099,41 @@
    "billing": "per second",
    "pricing_caveat": null,
    "cpu_models": [
-    "AMD Ryzen 9 9950X 16-Core Processor"
+    "AMD EPYC-Milan Processor"
    ],
    "vcpus": 4,
    "memory_gib": 14.5,
    "disk_gb": 59,
    "virtualization": "kvm",
-   "location": "New York City, US",
+   "location": "Warrenton, US",
    "coordinates": [
-    40.7143,
-    -74.006
+    38.7135,
+    -77.7953
    ],
-   "network": "AS29066 velia.net Internetdienste GmbH",
+   "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": 81.14745944300006,
-    "ci_cost": 0.0018222176666666666,
-    "zod_test": 32.855120432000035,
-    "posthog_typecheck": 19.66022105800002,
-    "posthog_lint": 5.166025182999988,
-    "redis_build": 23.466092770000017,
-    "compile_single": 11.682863836000024,
+    "ci_job": 146.23538158499997,
+    "ci_cost": 0.0032666584999999997,
+    "zod_test": 61.86789229100003,
+    "posthog_typecheck": 33.56740441299996,
+    "posthog_lint": 10.398445270999957,
+    "redis_build": 40.40163961000002,
+    "compile_single": 21.05252345399998,
     "docker_cold": null,
     "docker_cached": null,
-    "queue": 7.0,
-    "cache_restore": 2.1045615673065186,
-    "cache_save": 4.030421733856201,
-    "download": 673.0402093806546,
-    "apt_install": 2.2803034160000006,
-    "cpu_single": 6645.5,
-    "cpu_multi": 25920.71,
-    "memory": 19641.18,
-    "seq_read": 36631.5178,
-    "seq_write": 17916.802329,
-    "rand_read": 834249.383374,
-    "rand_write": 691886.207586,
-    "fsync": 35616.638336
+    "queue": 10.0,
+    "cache_restore": 5.073467016220093,
+    "cache_save": 6.953515291213989,
+    "download": 640.9978726690764,
+    "apt_install": 3.662264684,
+    "cpu_single": 3259.59,
+    "cpu_multi": 13796.87,
+    "memory": 27667.78,
+    "seq_read": 14646.022501,
+    "seq_write": 8038.500202,
+    "rand_read": 66014.332378,
+    "rand_write": 62880.207986,
+    "fsync": 3990.10099
    },
    "ranges": {
     "ci_job": null,
@@ -3160,8 +3160,8 @@
     "fsync": null
    },
    "sample_count": 1,
-   "measured_at": "2026-12-06T12:54:32.627495+00:00",
-   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47651836421"
+   "measured_at": "2026-12-06T13:02:23.048461+00:00",
+   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47652559905"
   },
   {
    "provider": "checklane",
