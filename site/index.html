@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GitHub Actions runner benchmarks: speed and cost compared · runners/bench</title>
+  <title>GitHub Actions runner benchmarks: speed and cost compared · runnersbench</title>
   <meta name="description" content="Independent benchmarks of GitHub Actions runner providers on 4 vCPU Linux x64 and arm64 runners and Apple Silicon Macs: CPU, memory, disk, network, queue time, real CI workloads and what they cost.">
   <link rel="canonical" href="https://runnersbench.com/">
   <meta name="author" content="Daniel Lockyer">
@@ -15,7 +15,7 @@
   <link rel="alternate" type="text/markdown" href="/llms.txt" title="Results for language models">
   <script>document.documentElement.classList.add("js");</script>
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="runners/bench">
+  <meta property="og:site_name" content="runnersbench">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://runnersbench.com/">
   <meta property="og:title" content="GitHub Actions runner benchmarks: speed and cost compared">
@@ -24,14 +24,14 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="runners/bench: CI runner benchmarks, GitHub Actions runner providers side by side">
+  <meta property="og:image:alt" content="runnersbench: CI runner benchmarks, GitHub Actions runner providers side by side">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@daniellockyer">
   <meta name="twitter:creator" content="@daniellockyer">
   <meta name="twitter:title" content="GitHub Actions runner benchmarks: speed and cost compared">
   <meta name="twitter:description" content="GitHub Actions runner providers benchmarked side by side on Linux x64, arm64 and macOS: CPU, disk, network, real CI workloads and their cost.">
   <meta name="twitter:image" content="https://runnersbench.com/og.png">
-  <meta name="twitter:image:alt" content="runners/bench: CI runner benchmarks, GitHub Actions runner providers side by side">
+  <meta name="twitter:image:alt" content="runnersbench: CI runner benchmarks, GitHub Actions runner providers side by side">
   <!-- seo:jsonld -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,8 +51,8 @@
         </span>
       </nav>
       <h1>CI runner benchmarks</h1>
-      <p class="lede" id="lede">GitHub Actions runner providers, benchmarked side by side on Linux x64, arm64 and macOS. Refreshed weekly.</p>
-      <div id="tabs" class="tabs" role="tablist"></div>
+      <p class="lede" id="lede">GitHub Actions runner providers, benchmarked side by side on Linux x64, arm64 and macOS.</p>
+      <p id="stats-for" class="stats-for"></p>
       <div id="stats" class="stats"></div>
       <div class="hero-foot">
         <p id="meta" class="meta"></p>
@@ -62,15 +62,20 @@
   </header>
   <nav class="section-nav" aria-label="Sections">
     <div class="wrap">
-      <a href="#s-benchmarks">Benchmarks</a>
-      <a href="#s-value">Price and speed</a>
-      <a href="#s-leaderboards">Leaderboards</a>
-      <a href="#s-compare">Compare</a>
-      <a href="#s-runners">Runners</a>
-      <a href="#s-locations">Locations</a>
-      <a href="#questions">Questions</a>
+      <div class="section-links">
+        <a href="#s-benchmarks">Benchmarks</a>
+        <a href="#s-value">Price and speed</a>
+        <a href="#s-leaderboards">Leaderboards</a>
+        <a href="#s-compare">Compare</a>
+        <a href="#s-runners">Runners</a>
+        <a href="#s-locations">Locations</a>
+        <a href="#questions">Questions</a>
+      </div>
     </div>
   </nav>
+  <div class="wrap platforms">
+    <div id="tabs" class="tabs" role="tablist" aria-label="Platform"></div>
+  </div>
   <main class="wrap">
     <section id="s-benchmarks">
       <h2>Benchmarks</h2>
@@ -86,7 +91,7 @@
       <div class="scroll bleed"><table id="benchmarks"></table></div>
       <!-- seo:results -->
       <p class="caption">Hardware tests are synthetic. They help explain the workload results, but a machine can be tuned for them, so the headlines, the price chart and the comparison summary don't use them.</p>
-      <p class="caption pricing-notes" hidden></p>
+      <div class="caption pricing-notes" hidden></div>
     </section>
     <section id="s-value">
       <h2>Price and speed</h2>
@@ -109,7 +114,7 @@
       <p class="note">What each provider's runner reported about itself. Compliance is what each provider states on its own site, linked to the source.</p>
       <p class="caption" id="runners-caption"></p>
       <div class="scroll"><table id="runners"></table></div>
-      <p class="caption pricing-notes" hidden></p>
+      <div class="caption pricing-notes" hidden></div>
     </section>
     <section id="s-locations">
       <h2>Locations</h2>

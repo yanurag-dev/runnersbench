@@ -41,7 +41,9 @@ def apply_providers(results, path):
     with open(path) as f:
         specs = {r["label"]: r for r in json.load(f)["runners"]}
     for r in results:
-        r["spec"] = {**r["spec"], **specs.get(r["spec"].get("label"), {})}
+        spec = specs.get(r["spec"].get("label"))
+        if spec:  # The entry replaces the stored one, so a field removed from providers.json goes too.
+            r["spec"] = {**spec, **{k: r["spec"][k] for k in ("rep", "slug") if k in r["spec"]}}
 
 
 def job_name(spec):
@@ -152,8 +154,8 @@ def cost_per_job(r):
 # Pinned per provider so adding one doesn't recolour the others.
 COLORS = {
     "archil": "#66a80f", "avrea": "#4269d0", "blaze": "#c92a2a", "bitrise": "#492f5c", "blacksmith": "#efb118", "boat": "#ff725c", "buildkite": "#6cc5b0", "celesto": "#3ca951",
-    "checklane": "#ff8ab7", "depot": "#a463f2", "fasterci": "#0b7285", "flamewill": "#97bbf5", "github": "#9c6b4e", "groundbox": "#9498a0", "heaven": "#f08c00",
-    "homemade": "#a9c934", "incredibuild": "#ae3ec9", "instabox": "#2e9fd8", "jog": "#1c32ff", "latchkey": "#cc33aa", "luxor": "#2f4b7c", "monkci": "#5f3dc4", "namespace": "#d6336c", "runcloud": "#087f5b", "runjob": "#c2255c", "runloft": "#e8590c", "starsling": "#8f2d56", "ubicloud": "#8c8c1a", "warpbuild": "#00a3a3",
+    "checklane": "#ff8ab7", "circleci": "#343a40", "depot": "#a463f2", "fasterci": "#0b7285", "flamewill": "#97bbf5", "github": "#9c6b4e", "groundbox": "#9498a0", "heaven": "#f08c00",
+    "homemade": "#a9c934", "incredibuild": "#ae3ec9", "instabox": "#2e9fd8", "jog": "#1c32ff", "latchkey": "#cc33aa", "luxor": "#2f4b7c", "monkci": "#5f3dc4", "namespace": "#d6336c", "runcloud": "#087f5b", "runjob": "#c2255c", "runloft": "#e8590c", "starsling": "#8f2d56", "tuist": "#b197fc", "ubicloud": "#8c8c1a", "warpbuild": "#00a3a3",
 }
 DEFAULT_COLOR = "#64748b"
 
@@ -187,6 +189,7 @@ METRIC_GROUPS = [
         ("posthog_typecheck", "PostHog type check (s)", lambda r: get(r, "benchmarks", "posthog_typecheck", "seconds"), False),
         ("posthog_lint", "PostHog lint (s)", lambda r: get(r, "benchmarks", "posthog_lint", "seconds"), False),
         ("redis_build", "Redis build (s)", lambda r: get(r, "benchmarks", "compile_redis", "seconds"), False),
+        ("compile_single", "SQLite compile, 1 thread (s)", lambda r: get(r, "benchmarks", "compile_single", "seconds"), False),
         ("docker_cold", "Docker build, no cache (s)", lambda r: get(r, "benchmarks", "docker", "cold_seconds"), False),
         ("docker_cached", "Docker build, cached (s)", lambda r: get(r, "benchmarks", "docker", "cached_seconds"), False),
     ]),

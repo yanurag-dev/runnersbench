@@ -73,7 +73,7 @@ def questions(data):
          + " Linux runners are each provider's 4 vCPU size on Ubuntu 24.04; Macs are each provider's smallest Apple Silicon size on macOS 26."),
         ("How are the runners benchmarked?",
          "Every runner runs the same script at the same moment, three times: sysbench CPU and memory tests after a warm-up, "
-         "fio sequential, 4k random and fsync disk tests, a 10-second sustained download test, package installs, a 1 GB actions/cache save and restore, a cold and a cached Docker build, a Redis build, PostHog's lint and type check, and Zod's tests. "
+         "fio sequential, 4k random and fsync disk tests, a 10-second sustained download test, package installs, a 1 GB actions/cache save and restore, a cold and a cached Docker build, a Redis build, a single-threaded C compile, PostHog's lint and type check, and Zod's tests. "
          "Queue time comes from the GitHub API. The site shows each metric's median and the spread across runs."),
     ]
     if per_minute:
@@ -229,7 +229,7 @@ def llms_txt(data, names, qa):
 
 def jsonld(data, names, qa):
     graph = [
-        {"@type": "WebSite", "@id": URL + "#website", "url": URL, "name": "runners/bench",
+        {"@type": "WebSite", "@id": URL + "#website", "url": URL, "name": "runnersbench",
          "description": "Benchmarks of GitHub Actions runner providers."},
         {"@type": "Dataset", "@id": URL + "#dataset", "url": URL, "name": "GitHub Actions runner benchmarks",
          "description": f"CPU, memory, disk, network, queue time, CI job time and cost for GitHub Actions runners from {join(names)}, "
@@ -259,7 +259,7 @@ def main():
     path = os.path.join(site, "index.html")
     with open(path) as f:
         html = f.read()
-    lede = f"{len(names)} GitHub Actions runner providers, benchmarked side by side on Linux x64, arm64 and macOS. Refreshed weekly."
+    lede = f"{len(names)} GitHub Actions runner providers, benchmarked side by side on Linux x64, arm64 and macOS."
     html = re.sub(r'(<p class="lede" id="lede">).*?(</p>)', lambda m: m.group(1) + lede + m.group(2), html, flags=re.S)
     faq = "\n".join(f"        <div><h3>{escape(q)}</h3><p>{escape(a)}</p></div>" for q, a in qa)
     html = html.replace("        <!-- seo:faq -->", faq).replace("  <!-- seo:jsonld -->", "  " + jsonld(data, names, qa))

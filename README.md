@@ -1,4 +1,4 @@
-<a href="https://runnersbench.com/"><img src="site/og.png" alt="runners/bench: CI runner benchmarks"></a>
+<a href="https://runnersbench.com/"><img src="site/og.png" alt="runnersbench: CI runner benchmarks"></a>
 
 <p align="center">
   <a href="https://runnersbench.com/"><img src="https://img.shields.io/badge/results-runnersbench.com-2b3445?style=flat-square" alt="Results"></a>
@@ -33,13 +33,15 @@ spread.
 | ![](https://img.shields.io/badge/-%20-6cc5b0?style=flat-square) | Buildkite | ✓ |  |  | [SOC 2 Type II](https://buildkite.com/about/security/) |
 | ![](https://img.shields.io/badge/-%20-3ca951?style=flat-square) | Celesto | ✓ |  |  | [SOC 2 in progress](https://trust.celesto.ai/) |
 | ![](https://img.shields.io/badge/-%20-ff8ab7?style=flat-square) | Checklane | ✓ |  |  | – |
+| ![](https://img.shields.io/badge/-%20-343a40?style=flat-square) | CircleCI | ✓ |  |  | [SOC 2 Type II](https://circleci.com/security/) |
 | ![](https://img.shields.io/badge/-%20-a463f2?style=flat-square) | Depot | ✓ | ✓ | ✓ | [SOC 2 Type II](https://depot.dev/security) |
 | ![](https://img.shields.io/badge/-%20-97bbf5?style=flat-square) | FlameWill |  | ✓ |  | – |
 | ![](https://img.shields.io/badge/-%20-9c6b4e?style=flat-square) | GitHub | ✓ | ✓ | ✓ | [SOC 2 Type II · ISO 27001](https://docs.github.com/en/enterprise-cloud@latest/admin/overview/accessing-compliance-reports-for-your-enterprise) |
 | ![](https://img.shields.io/badge/-%20-9498a0?style=flat-square) | Groundbox | ✓ |  | ✓ | – |
-| ![](https://img.shields.io/badge/-%20-f08c00?style=flat-square) | Heaven | ✓ |  |  | – |
+| ![](https://img.shields.io/badge/-%20-f08c00?style=flat-square) | Heaven | ✓ |  |  | [SOC 2 in progress](https://heaven.dev/) |
 | ![](https://img.shields.io/badge/-%20-a9c934?style=flat-square) | Homemade | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-2e9fd8?style=flat-square) | Instabox | ✓ |  |  | – |
+| ![](https://img.shields.io/badge/-%20-1c32ff?style=flat-square) | Jog Max | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-cc33aa?style=flat-square) | Latchkey | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-2f4b7c?style=flat-square) | Luxor | ✓ |  | ✓ | [SOC 2 in progress](https://luxor.ai/company/security) |
 | ![](https://img.shields.io/badge/-%20-5f3dc4?style=flat-square) | Monk CI | ✓ |  |  | [SOC 2 Type I · ISO 27001](https://monkci.com/docs/faq) |
@@ -48,6 +50,7 @@ spread.
 | ![](https://img.shields.io/badge/-%20-c2255c?style=flat-square) | RunJob | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-e8590c?style=flat-square) | Runloft | ✓ |  |  | – |
 | ![](https://img.shields.io/badge/-%20-8f2d56?style=flat-square) | StarSling | ✓ |  |  | [SOC 2 in progress](https://docs.starsling.dev/security/compliance) |
+| ![](https://img.shields.io/badge/-%20-b197fc?style=flat-square) | Tuist | ✓ |  | ✓ | – |
 | ![](https://img.shields.io/badge/-%20-8c8c1a?style=flat-square) | Ubicloud | ✓ | ✓ |  | [SOC 2 Type II](https://www.ubicloud.com/docs/security/overview) |
 | ![](https://img.shields.io/badge/-%20-00a3a3?style=flat-square) | WarpBuild | ✓ | ✓ | ✓ | [SOC 2 Type II](https://trust.warpbuild.com/) |
 <!-- providers:end -->
@@ -68,6 +71,7 @@ each provider runs its smallest Apple Silicon machine on macOS 26.
 | **Cache** | Save and restore 1 GiB of incompressible data using `actions/cache` on GitHub Actions or `buildkite-agent cache` on Buildkite |
 | **Docker build** | A [small React app](bench/docker) built with no cache, then rebuilt after a source edit in a second job on a fresh runner (Linux only). Layers are kept by each provider's own Docker caching where it has one (Blacksmith and FlameWill builders, Depot and Namespace remote builders, Groundbox's default builder, Avrea's cache), otherwise by the Actions cache (`type=gha`), which most providers serve from their own storage |
 | **Redis build** | `make -j$(nproc)` |
+| **SQLite compile, 1 thread** | `cc -O2 -c` on SQLite's [amalgamation](https://www.sqlite.org/amalgamation.html), one 9 MB C file, so it measures one core. The compiler differs by platform (gcc on Ubuntu, Apple clang on macOS), so compare within a platform. Downloading the source isn't timed |
 | **PostHog lint** | [PostHog](https://github.com/PostHog/posthog)'s CI lint at a fixed commit: `ruff check`, `ruff format --check` and `oxlint`, at the versions its lockfiles pin, on about 78,000 files. Downloading the source and tools isn't timed |
 | **PostHog type check** | `ty check` on the same PostHog commit, at the version its lockfile pins (Linux only: it needs about 7 GB, which swaps on the smallest Macs). PostHog's dependencies aren't installed, so third-party imports stay unresolved; the errors that causes are counted but don't fail the run |
 | **Zod tests** | [Zod](https://github.com/colinhacks/zod)'s `test` script at v4.6.7: Vitest runs about 8,300 tests and type-checks them with `tsc`, on Node 24 through [nub](https://github.com/nubjs/nub), the package manager Zod uses. Installing and building Zod isn't timed. A failing test fails the run |
@@ -151,6 +155,31 @@ object are run by the `bench-buildkite` job through the Buildkite API
    pull requests.
 3. Save an API token with `read_builds`, `write_builds` and `read_artifacts`
    as the `BUILDKITE_API_TOKEN` Actions secret.
+
+</details>
+
+<details>
+<summary><strong>CircleCI setup</strong></summary>
+
+CircleCI doesn't run GitHub Actions jobs either, so entries with a `circleci`
+object are run by the `bench-circleci` job through the CircleCI API
+([`bench/circleci.py`](bench/circleci.py)), with queue time from CircleCI. The
+job runs on a `machine` (VM) executor, so its disk and CPU numbers compare with
+the other runners.
+
+1. Connect this repo as a CircleCI project. Pushes and pull requests start no
+   workflow, because [`.circleci/config.yml`](.circleci/config.yml) only runs
+   when the API sets its `run_bench` parameter.
+2. Set `circleci.project_slug` in `providers.json` (`gh/<org>/<repo>`, or
+   `circleci/<org id>/<project id>` for a GitHub App project) and
+   `circleci.resource_class` (`large` is 4 vCPU on Ubuntu 24.04). A GitHub App
+   project also needs `circleci.definition_id`, the pipeline definition ID from
+   Project Settings → Project Setup.
+3. Save a personal API token as the `CIRCLECI_API_TOKEN` Actions secret.
+4. Set `enabled` to `true`.
+
+The API starts a pipeline on a branch, not a commit, so a run benchmarks the
+branch's latest commit. The Docker builds aren't run on CircleCI yet.
 
 </details>
 
