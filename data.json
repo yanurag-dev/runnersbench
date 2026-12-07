@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:05:06.867754+00:00",
+ "generated_at": "2026-12-07T07:12:39.919749+00:00",
  "sample_count": 130,
  "benchmark_versions": [
   6
@@ -46,8 +46,8 @@
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/47556735181"
   },
   {
-   "run_id": "47768155910",
-   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47768155910"
+   "run_id": "47769179828",
+   "url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47769179828"
   }
  ],
  "metrics": [
@@ -3112,28 +3112,28 @@
    ],
    "network": "AS29066 velia.net Internetdienste GmbH",
    "medians": {
-    "ci_job": 78.37471096300004,
+    "ci_job": 78.65864982800002,
     "ci_cost": 0.0017555511666666667,
-    "zod_test": 33.389618515999985,
-    "posthog_typecheck": 16.589390207000037,
-    "posthog_lint": 5.087405611999998,
-    "redis_build": 23.308296628000022,
-    "compile_single": 11.784096772999987,
+    "zod_test": 33.350677469000004,
+    "posthog_typecheck": 16.744987844000008,
+    "posthog_lint": 5.166173710999999,
+    "redis_build": 23.396810804000012,
+    "compile_single": 11.790536104000012,
     "docker_cold": null,
     "docker_cached": null,
     "queue": 7.0,
-    "cache_restore": 2.544501304626465,
-    "cache_save": 3.6519415378570557,
-    "download": 756.7753816124975,
-    "apt_install": 1.252768283,
-    "cpu_single": 6671.58,
-    "cpu_multi": 26112.14,
-    "memory": 20206.75,
-    "seq_read": 39120.671281,
-    "seq_write": 18893.870213,
-    "rand_read": 874646.023598,
-    "rand_write": 689110.525965,
-    "fsync": 35812.718728
+    "cache_restore": 2.8532612323760986,
+    "cache_save": 3.7649476528167725,
+    "download": 803.1826104513652,
+    "apt_install": 1.5598183220000017,
+    "cpu_single": 6619.54,
+    "cpu_multi": 25926.8,
+    "memory": 20191.41,
+    "seq_read": 39258.02558,
+    "seq_write": 18459.928489,
+    "rand_read": 869502.766482,
+    "rand_write": 670691.620559,
+    "fsync": 34533.646635
    },
    "ranges": {
     "ci_job": null,
@@ -3160,8 +3160,8 @@
     "fsync": null
    },
    "sample_count": 1,
-   "measured_at": "2026-12-07T06:59:43.547000+00:00",
-   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47768155910"
+   "measured_at": "2026-12-07T07:07:12.773769+00:00",
+   "run_url": "https://github.com/yanurag-dev/runnersbench/actions/runs/47769179828"
   },
   {
    "provider": "checklane",
