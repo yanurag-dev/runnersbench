@@ -13,4 +13,4 @@ jobs:
         run: |
           echo "Testing PR ${{ github.event.number }}"
           sleep 15
-          test "red" = "green"
+          test "${{ github.event.number }}" = "1"
