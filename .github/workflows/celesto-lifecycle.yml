@@ -1,0 +1,24 @@
+name: Celesto lifecycle test
+on:
+  workflow_dispatch:
+    inputs:
+      scenario:
+        type: choice
+        required: true
+        options: [failure, cancellation]
+permissions: {}
+jobs:
+  lifecycle:
+    name: ${{ inputs.scenario }}
+    runs-on: celesto-micro
+    timeout-minutes: 4
+    steps:
+      - name: Intentional failure
+        if: inputs.scenario == 'failure'
+        run: |
+          sleep 30
+          echo "Expected test failure"
+          exit 17
+      - name: Wait for manual cancellation
+        if: inputs.scenario == 'cancellation'
+        run: sleep 150
