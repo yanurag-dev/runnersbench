@@ -1,0 +1,33 @@
+name: Celesto smoke test
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: celesto-large
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore test cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: .celesto-smoke
+          key: celesto-smoke-v1-${{ github.run_id }}
+      - name: Check cache and keep the job visible
+        env:
+          HIT: ${{ steps.cache.outputs.cache-hit }}
+        run: |
+          if [ "$GITHUB_RUN_ATTEMPT" = 1 ]; then
+            mkdir -p .celesto-smoke
+            echo "$GITHUB_RUN_ID" > .celesto-smoke/marker
+          else
+            test "$HIT" = true
+            grep -Fx "$GITHUB_RUN_ID" .celesto-smoke/marker
+          fi
+          sleep 75
