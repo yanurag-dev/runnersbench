@@ -1,0 +1,16 @@
+name: Celesto PR check
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+jobs:
+  smoke:
+    if: github.head_ref == 'qa/celesto-pr-approval-1229' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: celesto-micro
+    timeout-minutes: 3
+    steps:
+      - name: Verify test input
+        run: |
+          echo "Testing PR ${{ github.event.number }}"
+          sleep 15
+          test "${{ github.event.number }}" = "1"
