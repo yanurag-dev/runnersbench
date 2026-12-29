@@ -1,0 +1,31 @@
+name: Celesto mixed outcomes
+run-name: Mixed test ${{ inputs.group }}
+on:
+  workflow_dispatch:
+    inputs:
+      group:
+        type: choice
+        required: true
+        options: [main, cancel]
+permissions: {}
+jobs:
+  micro:
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: ${{ fromJSON(inputs.group == 'main' && '[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]' || '[16,17,18,19,20]') }}
+    runs-on: celesto-micro
+    timeout-minutes: 5
+    steps:
+      - name: Exercise runner
+        run: |
+          slot=${{ matrix.slot }}
+          if [ "$slot" -gt 15 ]; then
+            sleep 210
+            exit 18
+          fi
+          sleep 100
+          if [ "$slot" -gt 10 ]; then
+            echo "Intentional failure"
+            exit 17
+          fi
